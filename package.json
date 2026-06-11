@@ -9,7 +9,8 @@
     "eject": "react-scripts eject"
   },
   "proxy": "http://localhost:3001",
-  
+  "allowedHosts": "all",
+
   "dependencies": {
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
