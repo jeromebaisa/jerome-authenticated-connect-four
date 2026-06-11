@@ -17,7 +17,7 @@ const USERS_FILE = "./users.json";
 const SECRET = "SecretKey";
 
 app.use(cors({
-  origin: "http://localhost:3000",
+  origin: true,
   credentials: true
 }));
 
