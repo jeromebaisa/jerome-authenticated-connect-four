@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.reset-button {
+  margin-top: 10px;
+}
+
+canvas {
+  background-color: blue;
+  border: 1px solid black;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+p {
+  margin-top: 10px;
+}
